@@ -2,10 +2,11 @@
 ![](https://github.com/rgarciam6/2020-2021-LTAW-Practicas/raw/main/P0/cabecera.PNG)
 
 ## ÍNDICE
-* [Currículum Vitae]()
-* Equipo
-* Enlaces de interés
-* Licencia
+* [Currículum Vitae](#currículum-vitae)
+* [Equipo](#Equipo)
+* [Herramientas](#Herramientas)
+* [Enlaces de interés](#enlaces-de-interés)
+* [Licencia](#Licencia)
 
 ### Currículum Vitae
 * Técnico Superior en Sistemas de Telecomunicaciones e Informáticos
