@@ -1,4 +1,5 @@
 # PRÁCTICAS LTAW 2020/2021
+![](https://github.com/rgarciam6/2020-2021-LTAW-Practicas/raw/main/P0/cabecera.PNG)
 
 Por hacer:
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
