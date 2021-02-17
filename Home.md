@@ -2,7 +2,7 @@
 ![](https://github.com/rgarciam6/2020-2021-LTAW-Practicas/raw/main/P0/cabecera.PNG)
 
 ## ÍNDICE
-* Currículum Vitae
+* [Currículum Vitae]()
 * Equipo
 * Enlaces de interés
 * Licencia
@@ -10,6 +10,7 @@
 ### Currículum Vitae
 * Técnico Superior en Sistemas de Telecomunicaciones e Informáticos
 * Futura Ingeniera en Sistemas Audiovisuales y Multimedia
+* Actualmente trabajando como Técnico informático
 
 ### Equipo
 | Procesador | Memoria RAM | Sistema Operativo | Tipo de Sistema | Tarjeta gráfica |
