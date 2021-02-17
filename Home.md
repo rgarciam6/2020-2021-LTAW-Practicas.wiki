@@ -5,13 +5,18 @@
 * [Currículum Vitae](#currículum-vitae)
 * [Equipo](#Equipo)
 * [Herramientas](#Herramientas)
+* [Notas](#Notas)
 * [Enlaces de interés](#enlaces-de-interés)
 * [Licencia](#Licencia)
 
 ### Currículum Vitae
-* Técnico Superior en Sistemas de Telecomunicaciones e Informáticos
-* Futura Ingeniera en Sistemas Audiovisuales y Multimedia
-* Actualmente trabajando como Técnico informático
+* Nombre: Rebeca
+* Formación:
+  * Técnico Superior en Sistemas de Telecomunicaciones e Informáticos
+  * Futura Ingeniera en Sistemas Audiovisuales y Multimedia
+* Experiencia profesional:
+  * 2017 - Ayudante de redacción en periódico local
+  * Actualmente trabajando como Técnico informático
 
 ### Equipo
 | Procesador | Memoria RAM | Sistema Operativo | Tipo de Sistema | Tarjeta gráfica |
@@ -23,6 +28,12 @@
 * Github
 
 ![](https://github.com/rgarciam6/2020-2021-LTAW-Practicas/raw/main/P0/logos.PNG)
+
+### Notas
+|  P1 |  P2 |  P3 |  P4 |  P5 |
+|-----|-----|-----|-----|-----|
+|  -  |  -  |  -  |  -  |  -  |
+
 ### Enlaces de interés
 * [Wiki LTAW](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
 * [Mi usuario de github](https://github.com/rgarciam6/)
