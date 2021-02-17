@@ -1,4 +1,4 @@
-https://github.com/rgarciam6/2020-2021-LTAW-Practicas
+https://github.com/rgarciam6/2020-2021-LTAW-Practicas/wiki
 
 ## Documentación
 
