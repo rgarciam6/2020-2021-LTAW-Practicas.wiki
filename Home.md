@@ -2,7 +2,7 @@
 ![](https://github.com/rgarciam6/2020-2021-LTAW-Practicas/raw/main/P0/cabecera.PNG)
 
 ## ÍNDICE
-* [Currículum Vitae] (###Currículum Vitae)
+* Currículum Vitae
 * Equipo
 * Enlaces de interés
 * Licencia
@@ -10,11 +10,20 @@
 ### Currículum Vitae
 * Técnico Superior en Sistemas de Telecomunicaciones e Informáticos
 * Futura Ingeniera en Sistemas Audiovisuales y Multimedia
-Por hacer:
 
-* Índice de contenido: Enlaces a las diferentes secciones de la página principal
-* Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
-* Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
-* Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
-* Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
-* Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
+### Equipo
+| Procesador | Memoria RAM | Sistema Operativo | Tipo de Sistema | Tarjeta gráfica |
+|---------|-------|------|------|------|
+|  Intel(R) Core(TM) i7-7700HQ|   16 GB   | Windows 10 Home |   Sistema Operativo de 64 bits  | NVIDIA GeForce GTX 1050 |
+
+### Herramientas
+* VSCode
+* Github
+
+![](https://github.com/rgarciam6/2020-2021-LTAW-Practicas/raw/main/P0/logos.PNG)
+### Enlaces de interés
+* [Wiki LTAW](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
+* [Mi usuario de github](https://github.com/rgarciam6/)
+
+### Licencia
+![](https://upload.wikimedia.org/wikipedia/commons/2/2f/CC_BY-SA_3.0.png)
