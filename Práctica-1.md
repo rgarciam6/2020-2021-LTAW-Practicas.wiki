@@ -13,3 +13,4 @@ Este servidor web se ha implementado empleando nodejs, este código se encuentra
 * Con server.listen(PUERTO) se activa el servidor creado para escuchar en el puerto declarado anteriormente.
 
 ### Front-end
+El front-end de la tienda, en este caso una librería, está formado por una página principal ***tienda.html*** con su correspondiente archivo css para definir el estilo (tienda.css). Dentro de esta página principal encontramos tres productos, tres géneros literarios. Cada uno de estos géneros tiene su propio fichero html y un css común para todos (productos.css)
