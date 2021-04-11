@@ -4,6 +4,7 @@
 
 ## Documentación Técnica 
 ### Servidor web
+Este servidor web se ha implementado empleando nodejs, este código se encuentra en el archivo tienda.js. El código se estructura de la siguiente manera.
 * Se importan los módulos url, http y fs.
 * Se declara el puerto 9000 en el que escucha el servidor.
 * Se crea el servidor con createServer con una función de retrollamada.
