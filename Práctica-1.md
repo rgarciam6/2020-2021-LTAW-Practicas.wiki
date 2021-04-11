@@ -4,4 +4,11 @@
 
 ## Documentación Técnica 
 ### Servidor web
+* Se importan los módulos url, http y fs.
+* Se declara el puerto 9000 en el que escucha el servidor.
+* Se crea el servidor con createServer con una función de retrollamada.
+* Se crea el objeto URL y se analiza el recurso solicitado por el cliente, comprobando su extensión para asignarle un tipo de mime. Estos valores son mostrados por consola.
+* Se lleva a cabo la lectura asíncrona de los ficheros con fs.readFile(resource, function(err, data), devolviendo 404 Not Found en la cabecera del mensaje si no encuentra la página o 200 OK si se obtiene respuesta, utilizando para ello res.writeHead().
+* Con server.listen(PUERTO) se activa el servidor creado para escuchar en el puerto declarado anteriormente.
+
 ### Front-end
