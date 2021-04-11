@@ -1,3 +1,4 @@
+![](https://github.com/rgarciam6/2020-2021-LTAW-Practicas/raw/main/P0/cabecera.PNG)
 # ÍNDICE DE CONTENIDOS
 * [Documentación Técnica](#Servidor)
 * [Manual de usuario](#Front-end)
