@@ -26,3 +26,7 @@ Una vez lanzado el servidor, abrimos el navegador (preferiblemente **Firefox**) 
 
 #### Bienvenidos a la librería
 ![](https://github.com/rgarciam6/2020-2021-LTAW-Practicas/blob/main/P1/wiki/pagina_ppal.PNG)
+
+Ahora, para acceder a tu género literario favorito, solo tendrás que hacer click sobre la imagen y cada una de ellas te llevará tres fantásticos libros del género. Para retroceder a la página principal basta con hacer click sobre la cabecera.
+
+En caso de querer comprar alguno de estos libros, al añadir al carrito aparecerá la página de error. Esta página también aparecerá cuando el recurso solicitado no esté disponible.
