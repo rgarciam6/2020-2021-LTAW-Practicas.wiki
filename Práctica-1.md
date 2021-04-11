@@ -19,3 +19,8 @@ El front-end de la tienda, en este caso una librería, está formado por una pá
 ### La librería de Rebeca
 Para poder adentrarnos en esta librería debemos, en primer lugar, lanzar el servidor de la siguiente manera: 
 > node tienda.js
+Una vez lanzado el servidor, abrimos el navegador (preferiblemente **Firefox**) y copiamos la siguiente URL:
+> localhost:9000
+
+#### Bienvenidos a la librería
+![](https://github.com/rgarciam6/2020-2021-LTAW-Practicas/blob/main/P1/wiki/pagina_ppal.PNG)
