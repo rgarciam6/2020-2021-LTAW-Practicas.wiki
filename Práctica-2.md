@@ -10,20 +10,23 @@ Este servidor web se ha implementado empleando nodejs, este código se encuentra
 * Se declaran las constantes de la página principal, página de error, formularios de login y pedido, páginas relativas al login, páginas relativas al pedido, páginas relativas al carrito, páginas de los productos y bases de datos json.
 * Se han declarado funciones para procesar las cookies del usuario y del carrito y para obtener el total de productos añadidos al carrito.
 * Mediante un switch case se procesa la petición en función del recurso solicitado por el usuario.
-Se ha realizado la implementación de un servidor web utilizando nodejs, el cual implementará nuevas características en nuestra tienda. Será capaz de procesar una base de datos .json en la cual esta registrada toda la información relativa a la tienda (productos, stock, precios, ofertas, usuarios registrados, pedido realizados,...), tramite de registro, carrito de la compra, tramite de pedidos y la posibilidad de realizar búsquedas.
+* Con server.listen(PUERTO) se activa el servidor creado para escuchar en el puerto declarado anteriormente.
 
-El código utilizado para ello se estructura de la siguiente forma:
+### Front-end
+El front-end de la tienda, en este caso una librería, está formado por una página principal ***tienda.html*** con su correspondiente archivo css para definir el estilo (tienda.css). Dentro de esta página principal encontramos tres productos, tres géneros literarios. Cada uno de estos géneros tiene su propio fichero html y un css común para todos (productos.css). 
+Al acceder a la página principal tenemos la opción de registrarnos y de buscar el libro que nos interese. Tan solo se puede realizar la compra si se está registrado. No aparecerá la opción de Ir al carrito hasta que no nos registremos. Una vez registrados podremos llenar la cesta con todos los libros que queramos.
 
-Importación de los módulos http y fs.
-Definición del puerto a utilizar, en este caso el puerto 9000 (Indicado en las especificaciones)
-Declaración de constantes (Tipos de MIME, páginas HTML de cada sección/producto, formularios, base de datos json, ...)
-Obtención de listas variables con los datos de clientes registrados y productos disponibles en la tienda.
-Función para procesar una cookie correspondiente al usuario, utilizada para el proceso de Login.
-Función para procesar una cookie correspondiente al carrito, la cual contendrá la información de los distintos artículos que se quieren comprar al seleccionar la opción "añadir al carrito".
-Función para obtener la lista de artículos añadidos al carrito, procesando la cookie correspondiente.
-Creación del servidor:
-8.1. Procesamiento de la url.
-8.2. Dependiendo del pathname, se obtiene el recurso solicitado para su posterior procesamiento.
-8.3. Declaración de un "switch...case" en el cual se declaran los distintos procesamientos correspondientes a cada posible recurso.
-Se definen callbacks para que el servidor responda ante la solicitud y tratamiento de datos y para el evento "end".
-Por último, se activa el servidor para que escuche en el puerto 9000.
+## Manual de usuario
+### La librería de Rebeca
+Para poder adentrarnos en esta librería debemos, en primer lugar, lanzar el servidor de la siguiente manera: 
+> node tienda.js  
+
+Una vez lanzado el servidor, abrimos el navegador (preferiblemente **Firefox**) y copiamos la siguiente URL:
+> localhost:9000  
+
+
+#### Bienvenidos a la librería
+![](https://github.com/rgarciam6/2020-2021-LTAW-Practicas/blob/main/P2/pagina_ppal.PNG)
+
+Ahora, para acceder a tu género literario favorito, solo tendrás que hacer click sobre la imagen. Podrás volver a la página principal haciendo click sobre el enlace de Acceso a la pagina principal. Para poder comprar tus libros favoritos debes registrarte en primer lugar. Una vez registrado te saldrá la opción de ir al carrito para poder ver los artículos incluidos y finalizar tu compra. 
+Si aún no estás registrado saldrá una página indicando que no estás registrado. Si intentas acceder a cualquier recurso no disponible aparecerá una página de error.
