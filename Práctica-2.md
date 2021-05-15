@@ -28,5 +28,8 @@ Una vez lanzado el servidor, abrimos el navegador (preferiblemente **Firefox**) 
 #### Bienvenidos a la librería
 ![](https://github.com/rgarciam6/2020-2021-LTAW-Practicas/blob/main/P2/pagina_ppal.PNG)
 
-Ahora, para acceder a tu género literario favorito, solo tendrás que hacer click sobre la imagen. Podrás volver a la página principal haciendo click sobre el enlace de Acceso a la pagina principal. Para poder comprar tus libros favoritos debes registrarte en primer lugar. Una vez registrado te saldrá la opción de ir al carrito para poder ver los artículos incluidos y finalizar tu compra. 
-Si aún no estás registrado saldrá una página indicando que no estás registrado. Si intentas acceder a cualquier recurso no disponible aparecerá una página de error.
+Ahora, para acceder a tu género literario favorito, solo tendrás que hacer click sobre la imagen. 
+Podrás volver a la página principal haciendo click sobre el enlace de Acceso a la pagina principal. 
+Para poder comprar tus libros favoritos debes registrarte en primer lugar. 
+Una vez registrado te saldrá la opción de ir al carrito para poder ver los artículos incluidos y finalizar tu compra. 
+Si aún no estás registrado saldrá una página indicando que no estás registrado y si intentas acceder a cualquier recurso no disponible aparecerá una página de error.
