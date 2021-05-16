@@ -40,13 +40,14 @@ El html está formado por la cabecera *head* en la que se define el formato de t
 ## Manual de usuario
 ¡Bienvenido al chat!
 Para empezar a chatear lo primero que debes hacer es instalar en tu equipo los siguientes paquetes:
-> npm i websocket
-> npm i socket.io
-> npm i express
-> npm i colors
+> npm i websocket  
+> npm i socket.io  
+> npm i express  
+> npm i colors  
+
 Tras esta instalación debes abrir un terminal y ejecutar el comando:
 > node chat-server.js
 Y abrir un navegador (***Firefox***) y copiar la siguiente URL:
-> localhost:8080
+> localhost:8080  
 Así ya podrás acceder al chat
 ![](https://github.com/rgarciam6/2020-2021-LTAW-Practicas/blob/main/P3/public/chat.PNG)
