@@ -46,7 +46,7 @@ Para empezar a chatear lo primero que debes hacer es instalar en tu equipo los s
 > npm i colors  
 
 Tras esta instalación debes abrir un terminal y ejecutar el comando:
-> node chat-server.js
+> node chat-server.js  
 Y abrir un navegador (***Firefox***) y copiar la siguiente URL:
 > localhost:8080    
 Así ya podrás acceder al chat
