@@ -5,7 +5,7 @@
 ## Documentación Técnica 
 Esta práctica esta formada por un servidor ***chat-server.js***, un cliente ***chat-client.js***, el archivo html ***chat.html*** y el archivo css ***chat.css***. Los archivos chat-client.js, chat.html, chat.css y las imágenes están dentro de la carpeta public.
 
-###Back end
+###Back end  
 ####Servidor
 * Se cargan las dependencias que vamos a utilizar (socket.io, http, express, colors)
 * Se declara el puerto en el que escucha el servidor (8080)
