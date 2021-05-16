@@ -17,6 +17,9 @@ Este servidor web se ha implementado empleando nodejs, este código se encuentra
 El front-end de la tienda, en este caso una librería, está formado por una página principal ***tienda.html*** con su correspondiente archivo css para definir el estilo (tienda.css). Dentro de esta página principal encontramos tres productos, tres géneros literarios. Cada uno de estos géneros tiene su propio fichero html y un css común para todos (productos.css). 
 Al acceder a la página principal tenemos la opción de registrarnos y de buscar el libro que nos interese. Tan solo se puede realizar la compra si se está registrado. No aparecerá la opción de Ir al carrito hasta que no nos registremos. Una vez registrados podremos llenar la cesta con todos los libros que queramos.
 
+### Mejora
+Se actualiza el stock de los productos tras realizar una compra.
+
 ## Manual de usuario
 ### La librería de Rebeca
 Para poder adentrarnos en esta librería debemos, en primer lugar, lanzar el servidor de la siguiente manera: 
