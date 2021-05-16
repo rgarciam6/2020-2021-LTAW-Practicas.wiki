@@ -48,6 +48,6 @@ Para empezar a chatear lo primero que debes hacer es instalar en tu equipo los s
 Tras esta instalación debes abrir un terminal y ejecutar el comando:
 > node chat-server.js
 Y abrir un navegador (***Firefox***) y copiar la siguiente URL:
-> localhost:8080  
+> localhost:8080    
 Así ya podrás acceder al chat
 ![](https://github.com/rgarciam6/2020-2021-LTAW-Practicas/blob/main/P3/public/chat.PNG)
