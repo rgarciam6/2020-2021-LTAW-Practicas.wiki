@@ -1,4 +1,4 @@
-![](https://github.com/rgarciam6/2020-2021-LTAW-Practicas/blob/main/P3/public/cabecera_wiki.PNG)
+![](https://github.com/rgarciam6/2020-2021-LTAW-Practicas/blob/main/P4/cabecera.PNG)
 # ÍNDICE DE CONTENIDOS
 * [Documentación Técnica](#Documentación-Técnica)
 * [Manual de usuario](#Manual-de-usuario)
