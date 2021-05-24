@@ -1,7 +1,7 @@
 ![](https://github.com/rgarciam6/2020-2021-LTAW-Practicas/blob/main/P3/public/cabecera_wiki.PNG)
 # ÍNDICE DE CONTENIDOS
-* [Documentación Técnica](#Servidor)
-* [Manual de usuario](#Front-end)
+* [Documentación Técnica](#Documentación Técnica)
+* [Manual de usuario](#Manual de usuario)
 
 ## Documentación Técnica 
 Esta práctica esta formada por un servidor ***chat-server.js***, un cliente ***chat-client.js***, el archivo html ***chat.html*** y el archivo css ***chat.css***. Los archivos chat-client.js, chat.html, chat.css y las imágenes están dentro de la carpeta public.
