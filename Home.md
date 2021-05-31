@@ -30,9 +30,9 @@
 ![](https://github.com/rgarciam6/2020-2021-LTAW-Practicas/raw/main/P0/logos.PNG)
 
 ### Notas
-|  P1 |  P2 |  P3 |  P4 |  P5 |
-|-----|-----|-----|-----|-----|
-|  -  |  -  |  -  |  -  |  -  |
+|  P1 |  P2 |  P3 |  P4 |
+|-----|-----|-----|-----|
+|  -  |  -  |  -  |  -  |
 
 ### Enlaces de interés
 * [Wiki LTAW](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
